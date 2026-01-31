@@ -1,0 +1,44 @@
+{
+  "greeting": "Merhaba",
+  "job": "Frontend Geliştirici",
+  "downloadCV": "CV İndir",
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımda",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "contact": "İletişim"
+  },
+  "about": {
+    "title": "Hakkımda",
+    "education": "Eğitim Bilgileri",
+    "experience": "Deneyimler",
+    "hobbies": "Hobiler"
+  },
+  "skillsPage": {
+    "title": "Teknik Yetenekler",
+    "level": "Seviye"
+  },
+  "projectsPage": {
+    "title": "Projelerim",
+    "filterAll": "Tümü",
+    "viewCode": "Kodu İncele",
+    "liveDemo": "Canlı Demo",
+    "close": "Kapat"
+  },
+  "contactPage": {
+    "title": "İletişime Geç",
+    "name": "Adınız Soyadınız",
+    "email": "E-posta Adresiniz",
+    "subject": "Konu",
+    "message": "Mesajınız",
+    "send": "Gönder",
+    "success": "Mesajınız başarıyla gönderildi!",
+    "error": "Lütfen tüm alanları doldurunuz."
+
+  },
+  "theme": {
+    "dark": "Karanlık",
+    "light": "Aydınlık"
+  }
+}

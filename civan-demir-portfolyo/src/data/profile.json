@@ -1,0 +1,32 @@
+{
+  "name": "Cıvan Demir",
+  "title": "Bilgisayar Mühendisliği Öğrencisi",
+  "bio": "Merhaba, ben Cıvan. İstanbul Rumeli Üniversitesi'nde öğrenciyim. Web teknolojileri ve yazılım geliştirme üzerine kendimi geliştiriyorum. Yeni teknolojileri öğrenmeyi ve proje geliştirmeyi seviyorum.",
+  "avatar": "civanprofil.jpeg",
+  "email": "demircivan43@gmail.com",
+  "phone": "+90 543 296 2944",
+  "location": "İstanbul, Türkiye",
+  "social": {
+    "github": "https://github.com/c1vandemir",
+    "linkedin": "https://www.linkedin.com/in/c%C4%B1van-demir-b30026342/",
+    "twitter": "https://x.com/CiwwanL"
+  },
+  "cvFile": "cv.pdf",
+  "education": [
+    {
+      "school": "İstanbul Rumeli Üniversitesi",
+      "department": "Bilgisayar Mühendisliği",
+      "date": "2023 - Devam Ediyor",
+      "description": "Lisans eğitimi."
+    }
+  ],
+  "experience": [
+    {
+      "company": "Staj Yeri / Freelance",
+      "position": "Stajyer Yazılımcı",
+      "date": "2024 Yazı",
+      "description": "Web geliştirme üzerine staj deneyimi."
+    }
+  ],
+  "hobbies": ["Kod Yazmak", "Teknoloji Takibi", "Oyun Oynamak", "Basketbol"]
+}

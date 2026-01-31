@@ -1,0 +1,27 @@
+[
+  {
+    "category": "Frontend",
+    "items": [
+      { "name": "HTML5 / CSS3", "level": 30 },
+      { "name": "JavaScript (ES6+)", "level": 45 },
+      { "name": "React.js", "level": 100 },
+      { "name": "Tailwind CSS", "level": 50 }
+    ]
+  },
+  {
+    "category": "Backend & Database",
+    "items": [
+      { "name": "Node.js", "level": 20 },
+      { "name": "SQL / MySQL", "level": 70 },
+      { "name": "Python", "level": 75 }
+    ]
+  },
+  {
+    "category": "Tools & Others",
+    "items": [
+      { "name": "Git / GitHub", "level": 85 },
+      { "name": "VS Code", "level": 95 },
+      { "name": "Figma", "level": 65 }
+    ]
+  }
+]

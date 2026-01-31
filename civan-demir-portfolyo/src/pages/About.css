@@ -1,0 +1,55 @@
+.about-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.section-title {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 10px;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.timeline-item {
+  background-color: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid var(--primary-color);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.timeline-item h3 {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.timeline-item h4 {
+  margin: 5px 0;
+  color: var(--primary-color);
+  font-weight: normal;
+}
+
+.timeline-date {
+  font-size: 0.9rem;
+  color: var(--text-color);
+  opacity: 0.7;
+  font-style: italic;
+}
+
+.hobbies-list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hobby-tag {
+  background-color: var(--card-bg);
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: 500;
+}

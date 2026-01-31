@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "title": "Kişisel Portfolyo",
+    "description": "Şu an gezdiğiniz bu web sitesi. React ve Context API kullanılarak geliştirildi.",
+    "image": "PORTFOLYO PROJE.png",
+    "technologies": ["React", "Context API", "CSS"],
+    "category": "Frontend"
+   
+  },
+  {
+    "id": 2,
+    "title": "SJF VS RR Algoritma Karşılaştırması",
+    "description": "Kısa Süreli İş Önceliği (SJF) ve Round Robin (RR) CPU zamanlama algoritmalarını karşılaştıran bir web uygulaması.",
+    "image": "İŞLETİM SİS.png",
+    "technologies": ["C++", "Assembly"],
+    "category": "Frontend"
+  
+   
+  },
+  {
+    "id": 3,
+    "title": "Assembly Saat Projesi",
+    "description": "Assembly dilinde yazılmış bir saat projesi.",
+    "image": "MİKRO SAAT.png",
+    "technologies": ["Assembly", "80x86"],
+    "category": "Backend"
+    
+  },
+  {
+    "id": 4,
+    "title": "RumeliCare",
+    "description": "SQL ile geliştirilen bir sağlık yönetim sistemi.",
+    "image": "care.png",
+    "technologies": ["SQL"],
+    "category": "Backend"
+  },
+  {
+    "id": 5,
+    "title": "RumeliLearn Kurs Portalı",
+    "description": "React kullanılarak geliştirilen bir kurs portalı.",
+    "image": "Rumeli Learn.png",
+    "technologies": ["React"],
+    "category": "Frontend"
+  },
+  {
+    "id": 6,
+    "title": "CPU vs GPU Hesaplama Performansı",
+    "description": "C++ ile CPU ve GPU hesaplama performansını karşılaştıran bir uygulama.",
+    "image": "algoritma analiz.png",
+    "technologies": ["C++"],
+    "category": "Desktop"
+  }
+]
